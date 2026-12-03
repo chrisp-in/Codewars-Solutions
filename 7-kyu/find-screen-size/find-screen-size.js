@@ -1,7 +1,7 @@
 function findScreenHeight(width, ratio) {
-    const separator = ratio.split(":");
-    const[divisor,multiplier] = separator;
-    const height = Math.trunc((width * Number(multiplier)) / Number(divisor));
+    const ratioParts = ratio.split(":");
+    const[ratioWidth,ratioHeight] = ratioParts;
+    const height = Math.trunc((width * Number(ratioHeight)) / Number(ratioWidth));
     return `${width}x${height}`;
 }
-console.log(findScreenHeight(1024,"4:3"));
+​
